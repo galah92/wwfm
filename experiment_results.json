@@ -1,0 +1,9 @@
+{
+  "Figure 6 / Table III: N_max=8, N_required=6": {
+    "config": {
+      "name": "Figure 6 / Table III: N_max=8, N_required=6",
+      "n_max": 8,
+      "n_required": 6,
+      "num_seeds": 10
+    },
+    "target_sll": 
